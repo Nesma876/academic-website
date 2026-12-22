@@ -10,3 +10,9 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 
 /* Original portrait and published figure thumbnails */
 .identity .portrait{display:block;width:160px;height:200px;max-width:100%;object-fit:cover;margin:0 0 18px;border-radius:2px}.research-papers{list-style:none;padding:0;margin:8px 0 0;font-size:13px;line-height:1.5}.research-papers li{margin:5px 0}.research-overview .figure-link{display:block}.research-overview .figure-fallback{font-size:12px;display:flex;align-items:center;justify-content:center;min-height:84px;background:#f6f7f7;padding:10px;text-align:center}.research-overview [hidden]{display:none!important}.research-overview .research-visual img{max-width:168px;max-height:112px;object-fit:contain}.research-overview .research-row{gap:20px}@media(max-width:550px){.identity .portrait{width:128px;height:160px}.research-overview .research-row{gap:13px}}
+
+/* Site-wide justified prose */
+main p,main .content li,main figcaption,main .content .news li>div,main .content .pub small{ text-align:justify; text-justify:inter-word; hyphens:auto; overflow-wrap:break-word; }
+/* Keep short identity fields, headings, navigation, figure labels and controls aligned naturally. */
+.identity p,.identity .profiles,.content .work-links,.content .portfolio-end,.content .research-papers li,.content .portfolio-resource,.content .jump,.content .axis-question,main .research-visual figcaption{text-align:left}
+.home-masthead{justify-content:flex-end}.home-masthead nav{margin-top:0}@media(max-width:760px){.home-masthead{display:block}}
