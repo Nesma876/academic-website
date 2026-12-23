@@ -16,3 +16,15 @@ main p,main .content li,main figcaption,main .content .news li>div,main .content
 /* Keep short identity fields, headings, navigation, figure labels and controls aligned naturally. */
 .identity p,.identity .profiles,.content .work-links,.content .portfolio-end,.content .research-papers li,.content .portfolio-resource,.content .jump,.content .axis-question,main .research-visual figcaption{text-align:left}
 .home-masthead{justify-content:flex-end}.home-masthead nav{margin-top:0}@media(max-width:760px){.home-masthead{display:block}}
+
+/* Scholarly heading hierarchy — shared across all pages */
+main h1{color:#14232d;font-weight:700;letter-spacing:-.025em}
+main .content h2{color:#1e303c;font-weight:700;letter-spacing:-.012em}
+main .content h3{color:#243746;font-weight:700}
+main .content h4,main .content .work-row h4{color:#233540;font-weight:700}
+main .content h2 a,main .content h3 a,main .content h4 a{color:inherit;font-weight:inherit}
+main .content .paper-title{color:#263843;font-weight:600}
+main .content .resource-kind,main .content .course-domain,main .content .foundation-years{color:#4e606b;font-weight:600}
+main .content .resource-meta{font-weight:600;color:#344e5c}
+main .content .axis-question{color:#344d5e;font-weight:500}
+header nav a[aria-current=page]{font-weight:650;color:#203c50}
